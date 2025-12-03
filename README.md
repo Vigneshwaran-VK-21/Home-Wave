@@ -1,0 +1,1 @@
+HomeWave is an IoT-based smart home automation application that allows users to control and monitor home appliances directly from their Android mobile device. The app establishes Wi-Fi communication with an ESP/Arduino-based controller to toggle loads, automate energy usage, and improve security — all from anywhere within the network.
